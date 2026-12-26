@@ -1580,7 +1580,7 @@ Object.entries({
 <script>
 /* ---------- Verbindung: jedes Handy sendet nur seinen eigenen Stand, alle rechnen daraus dasselbe Turnier ---------- */
 const ROOT = 'kronensturm/v2/';
-const BROKERS = window.KRON_BROKERS || ['wss://broker.emqx.io:8084/mqtt', 'wss://broker.hivemq.com:8884/mqtt', 'wss://test.mosquitto.org:8081/mqtt'];
+const BROKERS = window.KRON_BROKERS || ['wss://broker.emqx.io:8084/mqtt', 'wss://broker.hivemq.com:8884/mqtt', 'wss://test.mosquitto.org:8081/mqtt', 'wss://mqtt.eclipseprojects.io:443/mqtt'];
 const inClaude = !!(window.claude && window.claude.use);
 
 /* Kleiner MQTT-3.1.1-Client über WebSocket (nur QoS 0).
